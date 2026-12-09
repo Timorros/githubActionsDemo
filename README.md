@@ -5,4 +5,4 @@ Template Repo for the GitHub Actions lecture (Software Engineering)
 
 | Platfor-Specific |
 |------------------|
-| ![Windows MSVC](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/Timorros/42bc2da17e680c12a45c6d2147edb280/windowsBadge.json&cacheSeconds=60) ![Linux GCC](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/Timorros/42bc2da17e680c12a45c6d2147edb280)|
+| ![Windows MSVC](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/Timorros/42bc2da17e680c12a45c6d2147edb280/raw/windowsBadge.json&cacheSeconds=60) ![Linux GCC](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/Timorros/42bc2da17e680c12a45c6d2147edb280/raw/linuxBadge.json&cacheSeconds=60)|
